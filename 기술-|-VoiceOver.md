@@ -20,16 +20,9 @@ extension NSObject {
 <br/>
 
 # ✅ UIAccessibility 기본 요소
-<br/>
-
 ## accessibilityElement
 보이스오버 모드에서 읽어 주어야 할 component들을 지정합니다. 
 일반적으로 Array에 담아 사용하며, 배열에 담긴 `순서` 대로 VoiceOver 모드에서 읽어줍니다. 
-
-**[코딩동에서의 예시]**
-``` swift
-view.accessibilityElements = [titleLabel, bottomView, nextButton]
-```
 
 **[일반적인 예시]**
 ``` swift
