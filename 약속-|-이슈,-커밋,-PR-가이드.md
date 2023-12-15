@@ -1,6 +1,6 @@
 ## 🤓 Issue 가이드
 ### Issue 템플릿
-|[FEAT/SETTING/DESIGN/FIX/REFACTOR/DOCS] 글 제목(노션 진행 상황 공유와 동일하게 작성하기) |
+|[FEAT/FIX/REFACTOR/STYLE/DOCS/TEST/CHORE] 글 제목 |
 |:------:|
 |<img width="923" alt="스크린샷 2023-10-14 오후 5 02 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/0d924303-59d6-453d-8d09-6f060db8ea3b">|
 <br/>
