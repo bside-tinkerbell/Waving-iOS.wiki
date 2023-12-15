@@ -1,2 +1,1 @@
-Welcome to the Waving-iOS wiki!
-![bg_img](https://github.com/bside-tinkerbell/Waving-iOS/assets/84610593/f4a2df87-b491-4b27-bfe1-29686a4dcf74)
+<img src = "https://github.com/bside-tinkerbell/Waving-iOS/assets/84610593/e9214642-2da9-42df-b847-61d1e399eb89" width = "1400">
