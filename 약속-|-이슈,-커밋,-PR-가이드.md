@@ -2,7 +2,7 @@
 ### Issue 템플릿
 |[FEAT/FIX/REFACTOR/STYLE/DOCS/TEST/CHORE] 글 제목 |
 |:------:|
-|<img width="923" alt="스크린샷 2023-10-14 오후 5 02 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/0d924303-59d6-453d-8d09-6f060db8ea3b">|
+|<img width="923" alt="스크린샷 2023-12-15 오후 12 18 55" src="https://github.com/bside-tinkerbell/Waving-iOS/assets/84610593/2a8c8938-ef20-41f5-915a-7d461223269a">|
 <br/>
 
 
