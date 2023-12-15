@@ -16,13 +16,16 @@
 ## 💌 Commit message 가이드
 ### 커밋 유형
 |커밋 타입|기능|사용 예시|
-|:-----|:--|:------|
-|[Feat]|새로운 기능 추가|[Feat] 화면 전환 기능 추가|
-|[Setting]|프로젝트 세팅 추가| [Setting] Info.plist에 카메라 사용 설정 변경|
-|[Fix]|버그 수정|[Fix] 메인 화면 스크롤 작동하지 않는 문제 해결|
-|[Docs]|문서 수정|[Doc] 리드미 파일 수정|
-|[Design]|간단한 UI 수치 변경, 컴포넌트 추가| [Design] 메인화면의 bgColor의 hex 값 변경|
-|[Refactor]|리팩터링|[Refactor] MVC에서 MVVM으로 구조 변경|
+|:---|:---|:----|
+|feat:|새로운 기능 추가|feat: 화면 전환 기능을 추가|
+|fix:|버그 수정|fix: 메인 화면에서 스크롤이 작동하지 않는 문제를 해결|
+|refactor:|리팩터링|refactor: MVC로 된 구조를 MVVM 구조로 리팩토링|
+|style:|코드 의미에 영향이 없는 UI 수치 변경|style: 메인화면의 bgColor의 hex 값 변경|
+|docs:|문서 수정|docs: readme 파일을 수정|
+|test:|테스트 코드 작성|test: 테스트 코드를 작성함|
+|chore:|기타 사항|chore: Info.plist에 push notification과 관련된 설정 변경|
+
+
 
 <br/>
 
