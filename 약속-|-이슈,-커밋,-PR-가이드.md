@@ -37,10 +37,11 @@
 
 ## ⚙️ Pull Request 가이드
 ### PR 템플릿 
-|[FEAT/SETTING/DESIGN/FIX/REFACTOR/DOCS] 글 제목|
+|[FEAT/FIX/REFACTOR/STYLE/DOCS/TEST/CHORE] 글 제목|
 |:------:|
-|<img width="936" alt="스크린샷 2023-10-14 오후 5 04 27" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/0132d3c9-2df1-4f2c-90cc-d31fa8b0c9c2">|
+|<img width="974" alt="스크린샷 2023-12-15 오후 12 51 07" src="https://github.com/bside-tinkerbell/Waving-iOS/assets/84610593/aa43eb6a-ea9f-4307-afd0-f9a993903c85">|
 <br/>
+
 
 
 ### 좋은 PR의 조건
@@ -61,8 +62,6 @@
      - 해당 문제를 해결하기 위해 나는 스스로 어디까지 고민해 봤는지
      - 함께 참고한 자료는 무엇인지
    ```
-8. `잠깐만! 자가체크` 는 여러분의 양심에 맡깁니다. 믿쑵니다 🙏
-
 ---
 **[Reviewer]**
 1. 리뷰할 때는 코드가 [Swift API GuideLine](https://cozzin.gitbook.io/swift-api-design-guidelines/)에 따라 맞게 작성되었는지 확인한다. 
